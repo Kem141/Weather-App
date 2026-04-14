@@ -1,0 +1,98 @@
+body {
+  background: radial-gradient(circle at top, #111, #000);
+  color: white;
+  font-family: "Poppins", sans-serif;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* MAIN CARD */
+.weather-app {
+  width: 340px;
+  padding: 30px;
+  border-radius: 20px;
+
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(15px);
+
+  box-shadow: 0 20px 60px rgba(0,0,0,0.6);
+  text-align: center;
+
+  transition: 0.3s ease;
+}
+
+.weather-app:hover {
+  transform: translateY(-5px);
+}
+
+/* TITLE */
+.weather-app h1 {
+  font-size: 26px;
+  margin-bottom: 20px;
+}
+
+/* INPUT */
+input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+
+  background: #111;
+  color: white;
+  margin-bottom: 15px;
+}
+
+/* BUTTON */
+button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+
+  background: #e63946;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #ff4d5a;
+}
+
+/* RESULT */
+.weather-box {
+  margin-top: 25px;
+}
+
+#location {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+#temp {
+  font-size: 48px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+#condition {
+  font-size: 16px;
+  color: #aaa;
+}
+
+/* ICON */
+#icon {
+  width: 90px;
+}
+
+/* ERROR */
+.error {
+  color: #ff4d5a;
+  margin-top: 15px;
+}
